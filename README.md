@@ -1,8 +1,8 @@
 # Abohaoa
-url : https://abohaoa.vercel.app
-A living weather window. Ultra-minimal, immersive, and fully weather-reactive — the entire
-atmosphere (sky, light, clouds, rain, snow, fog, lightning, wind motion) changes automatically
-based on live conditions, local time, temperature, and sun position.
+
+**Live app:** https://abohaoa.vercel.app
+
+A living weather window. Ultra-minimal, immersive, and fully weather-reactive. The entire atmosphere (sky, light, clouds, rain, snow, fog, lightning, wind motion) changes automatically based on live conditions, local time, temperature, and sun position.
 
 Built with **React + TypeScript + Vite + Tailwind CSS v4 + Framer Motion + Zustand**.
 
