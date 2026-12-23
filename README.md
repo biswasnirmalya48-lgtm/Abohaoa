@@ -97,3 +97,7 @@ changing the key.
   last known weather with an "Offline" badge.
 - Animation intensity (Calm / Normal / Vivid) is user-controlled in Settings, and the system
   reduced-motion preference always takes priority.
+
+## License
+
+MIT License. Copyright (c) 2026 Nirmalya Biswas. See [LICENSE](LICENSE) for the full text.
